@@ -793,6 +793,7 @@ svg{overflow:visible}
 .pipe4 .st.on{color:var(--lilacInk);font-weight:700}
 .pipe4 .st.on i{background:var(--lilac);border-color:var(--lilac);box-shadow:0 0 0 4px color-mix(in srgb,var(--lilac) 22%,transparent)}
 .pipe4 .ln{width:26px;height:2px;background:var(--line2);margin:0 8px;flex:none}
+.pub .cite a,.kicker a{color:var(--lilacInk);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 .copy{display:inline-flex;align-items:center;gap:8px;font:600 11px/1 var(--fm);letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line2);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 14px;cursor:pointer;white-space:nowrap;transition:border-color .25s,color .25s,background .25s}
 .copy:hover{border-color:var(--pink);color:var(--pinkInk)}
 .copy svg{width:14px;height:14px}
@@ -1383,7 +1384,7 @@ svg{overflow:visible}
    DATA — single source of truth. Every string is {en, de}.
    Sources: CV_eng_final.pdf, "JES article draft.pdf", Q&A 2026-10-07.
    ===================================================================== */
-const TODAY = 2026 + (11 - 1 + 5/30) / 12;   // 2026-11-05
+const TODAY = 2026 + (12 - 1 + 1/30) / 12;   // 2026-12-01
 
 const T = {
   status:{data:{en:"Open to data analyst & junior data science roles", de:"Offen für Data-Analyst- & Junior-Data-Science-Rollen"}, research:{en:"Open to research assistant roles", de:"Offen für Stellen als Forschungsassistenz"}},
@@ -1396,8 +1397,8 @@ const T = {
     de:"Data-Science-Absolventin (<mark>9,25 / 10</mark>), die an der CEU Social Data Science mit Schwerpunkt Applied Data Science studiert. Ich mache aus menschlichen Daten (Umfragen, Text, Verhalten) klare statistische Antworten. Beispiele: eine Studie mit 150 Teilnehmenden dazu, warum Menschen eine Bindung zu KI aufbauen, deren Modell <mark>37,1 % der Varianz erklärt</mark>, und eine Compliance-Plattform, die ich geleitet und entwickelt habe und die beim GigaHack 2025 <mark>den ersten Platz gewann</mark>."
 },
   research:{
-    en:"I'm training as a social data scientist at CEU and have already run a full study end to end: literature review, survey design, fieldwork, psychometrics and regression. It became a <mark>journal article</mark> on why people get attached to AI, now reviewed, revised and awaiting publication, which grew out of a <mark>10 / 10 thesis</mark>. I want to support a research group with careful data collection and analysis in Python.",
-    de:"Ich werde an der CEU zur Social Data Scientist ausgebildet und habe bereits eine vollständige Studie durchgeführt: Literaturrecherche, Fragebogendesign, Feldphase, Psychometrie und Regression. Daraus entstand ein <mark>Fachartikel</mark> darüber, warum Menschen eine Bindung zu KI aufbauen, der begutachtet und überarbeitet wurde und nun auf die Veröffentlichung wartet, hervorgegangen aus einer <mark>mit 10 / 10 bewerteten Abschlussarbeit</mark>. Ich möchte eine Forschungsgruppe mit sorgfältiger Datenerhebung und -analyse in Python unterstützen."
+    en:"I'm training as a social data scientist at CEU and have already run a full study end to end: literature review, survey design, fieldwork, psychometrics and regression. It became a <mark>published journal article</mark> on why people get attached to AI (Journal of Engineering Science, 2026), which grew out of a <mark>10 / 10 thesis</mark>. I want to support a research group with careful data collection and analysis in Python.",
+    de:"Ich werde an der CEU zur Social Data Scientist ausgebildet und habe bereits eine vollständige Studie durchgeführt: Literaturrecherche, Fragebogendesign, Feldphase, Psychometrie und Regression. Daraus entstand ein <mark>veröffentlichter Fachartikel</mark> darüber, warum Menschen eine Bindung zu KI aufbauen (Journal of Engineering Science, 2026), hervorgegangen aus einer <mark>mit 10 / 10 bewerteten Abschlussarbeit</mark>. Ich möchte eine Forschungsgruppe mit sorgfältiger Datenerhebung und -analyse in Python unterstützen."
   }
   },
   kwLbl:{en:"Keywords —", de:"Schlagwörter —"},
@@ -1417,7 +1418,7 @@ const T = {
   s8:{en:"Off the clock", de:"Abseits der Daten"},
   s9:{en:"What's next", de:"Wie es weitergeht"},
 
-  bGrade:{en:"awaiting publication", de:"Veröffentlichung ausstehend"}, bN:{en:"N = 150", de:"N = 150"}, bJes:{en:"from a 10 / 10 thesis", de:"aus einer 10/10-Abschlussarbeit"},
+  bGrade:{en:"published · JES 2026", de:"veröffentlicht · JES 2026"}, bN:{en:"N = 150", de:"N = 150"}, bJes:{en:"from a 10 / 10 thesis", de:"aus einer 10/10-Abschlussarbeit"},
   thTitle:{en:"Anthropomorphization and Emotional Attachment in Human–AI Relationships: A Cross-Sectional Quantitative Study", de:"Anthropomorphisierung und emotionale Bindung in Mensch-KI-Beziehungen: Eine quantitative Querschnittsstudie"},
   thAbs:{
     en:"Why do some people get emotionally attached to chatbots? A bilingual online survey (Sep 2025 – Mar 2026, shared via LinkedIn, Reddit and SurveySwap) measured six facets of attachment against anthropomorphisation, affect, self-confidence and what people use AI for. The analysis was done in Python with pandas, scipy and pingouin.",
@@ -1457,7 +1458,7 @@ const T = {
   f4:{en:"Fig. 4", de:"Abb. 4"},
   f4cap:{en:"One full research cycle behind the article. Click a stage to see what she did there.", de:"Ein vollständiger Forschungszyklus hinter dem Artikel. Eine Phase anklicken, um zu sehen, was dort passiert ist."},
   cycAuto:{en:"▶ auto", de:"▶ auto"}, cycPause:{en:"❚❚ pause", de:"❚❚ pause"},
-  footer:{en:"Compiled 2026-11-05 · sources: CV (2025), revised JES manuscript · all figures use values reported in the study", de:"Erstellt am 05.11.2026 · Quellen: Lebenslauf (2025), überarbeitetes JES-Manuskript · alle Abbildungen zeigen berichtete Studienwerte"}
+  footer:{en:"Compiled 2026-12-01 · sources: CV (2025), published JES article (2026) · all figures use values reported in the study", de:"Erstellt am 01.12.2026 · Quellen: Lebenslauf (2025), veröffentlichter JES-Artikel (2026) · alle Abbildungen zeigen berichtete Studienwerte"}
 };
 
 const ROT = {
@@ -1467,8 +1468,8 @@ const ROT = {
             de:[["Theorie","Hypothesen"],["Fragebögen","saubere Daten"],["Rohantworten","Evidenz"],["Modellen","Publikationen"]]}
 };
 const WINS = {
-  en:["<b>1st place</b> · GigaHack 2025","<b>10 / 10</b> thesis","<b>9.25 / 10</b> BSc average","Team lead &amp; main developer","Pitched to <b>100+</b> &amp; a CEO jury","<b>N = 150</b> study, run solo","Published <b>2025</b>","<b>R² = .371</b>","MSc · <b>CEU Vienna</b>","<b>4</b> languages"],
-  de:["<b>1. Platz</b> · GigaHack 2025","Abschlussarbeit <b>10 / 10</b>","BSc-Schnitt <b>9,25 / 10</b>","Teamleitung &amp; Hauptentwicklerin","Pitch vor <b>100+</b> &amp; CEO-Jury","<b>N = 150</b>, eigenständig erhoben","Publiziert <b>2025</b>","<b>R² = ,371</b>","MSc · <b>CEU Wien</b>","<b>4</b> Sprachen"]
+  en:["<b>1st place</b> · GigaHack 2025","<b>10 / 10</b> thesis","<b>9.25 / 10</b> BSc average","Team lead &amp; main developer","Pitched to <b>100+</b> &amp; a CEO jury","<b>N = 150</b> study, run solo","Published <b>2025</b> &amp; <b>2026</b>","<b>R² = .371</b>","MSc · <b>CEU Vienna</b>","<b>4</b> languages"],
+  de:["<b>1. Platz</b> · GigaHack 2025","Abschlussarbeit <b>10 / 10</b>","BSc-Schnitt <b>9,25 / 10</b>","Teamleitung &amp; Hauptentwicklerin","Pitch vor <b>100+</b> &amp; CEO-Jury","<b>N = 150</b>, eigenständig erhoben","Publiziert <b>2025</b> &amp; <b>2026</b>","<b>R² = ,371</b>","MSc · <b>CEU Wien</b>","<b>4</b> Sprachen"]
 };
 const KEYWORDS_RES = {en:["human–AI interaction","survey methodology","psychometrics","regression","social network analysis","Python"],
                       de:["Mensch-KI-Interaktion","Umfragemethodik","Psychometrie","Regression","Social Network Analysis","Python"]};
@@ -1483,7 +1484,7 @@ const STATS = [
   {v:10, d:0, unit:"/10", k:{en:"Thesis grade",de:"Note der Abschlussarbeit"}, s:{en:"human–AI attachment",de:"Mensch-KI-Bindung"}, p:1},
   {v:150, d:0, unit:"", k:{en:"Survey participants",de:"Umfrageteilnehmende"}, s:{en:"power = 0.96",de:"Teststärke = 0,96"}, p:.75},
   {v:37.1, d:1, unit:"%", k:{en:"Variance explained",de:"Erklärte Varianz"}, s:{en:"R² = .371, p < .001",de:"R² = ,371, p < ,001"}, p:.371},
-  {lens:"research", v:2, d:0, unit:"", k:{en:"Publications",de:"Publikationen"}, s:{en:"proceedings 2025 · journal MS",de:"Tagungsband 2025 · Zeitschriften-MS"}, p:.5},
+  {lens:"research", v:2, d:0, unit:"", k:{en:"Publications",de:"Publikationen"}, s:{en:"proceedings 2025 · JES 2026",de:"Tagungsband 2025 · JES 2026"}, p:.5},
   {lens:"research", v:6, d:0, unit:{en:"mo",de:"Mon."}, k:{en:"Fieldwork, run solo",de:"Feldphase, eigenständig"}, s:{en:"Sep 2025 – Mar 2026",de:"Sep 2025 – Mär 2026"}, p:.6},
   {lens:"data", v:30000, d:0, unit:"MDL", k:{en:"Hackathon first prize",de:"Hackathon-Preisgeld (1. Platz)"}, s:{en:"GigaHack 2025 · RegTech",de:"GigaHack 2025 · RegTech"}, p:1},
   {lens:"data", v:4, d:0, unit:"", k:{en:"Working languages",de:"Arbeitssprachen"}, s:{en:"RO · EN · RU · DE",de:"RO · EN · RU · DE"}, p:.8}
@@ -1497,7 +1498,7 @@ const TL = [
   {lane:1, at:2025.37, cls:"", lab:{en:"SNA paper",de:"SNA-Paper"}, side:"l", t:{en:"Paper: Social Network Analysis in Data Science",de:"Paper: Social Network Analysis in Data Science"}, w:"05/2025", d:{en:"TUM student conference, pp. 573–575.",de:"TUM-Studierendenkonferenz, S. 573–575."}},
   {lane:1, a:2025.67, b:2026.25, cls:"c", t:{en:"Survey fieldwork",de:"Feldphase der Umfrage"}, w:"09/2025 – 03/2026", d:{en:"Bilingual online survey; 150 valid responses.",de:"Zweisprachige Online-Umfrage; 150 gültige Antworten."}},
   {lane:1, at:2026.55, cls:"", t:{en:"BSc thesis defended · 10/10",de:"BSc-Abschlussarbeit verteidigt · 10/10"}, w:"2026", d:{en:"Graded 10/10, then developed into a journal article.",de:"Mit 10/10 bewertet und anschließend zum Fachartikel weiterentwickelt."}},
-  {lane:1, at:2026.84, cls:"key", lab:{en:"JES article",de:"JES-Artikel"}, t:{en:"JES article · awaiting publication",de:"JES-Artikel · Veröffentlichung ausstehend"}, w:"11/2026", d:{en:"Anthropomorphization and emotional attachment in human–AI relationships, with co-author Rodica Braniște. Reviewed and revised, awaiting publication in the Journal of Engineering Science.",de:"Anthropomorphisierung und emotionale Bindung in Mensch-KI-Beziehungen, mit Koautorin Rodica Braniște. Begutachtet und überarbeitet, Veröffentlichung im Journal of Engineering Science ausstehend."}},
+  {lane:1, at:2026.91, cls:"key", lab:{en:"JES article",de:"JES-Artikel"}, t:{en:"JES article · published",de:"JES-Artikel · veröffentlicht"}, w:"12/2026", d:{en:"Anthropomorphization and emotional attachment in human–AI relationships, with co-author Rodica Braniște. Published in the Journal of Engineering Science, 33(3), pp. 91–106.",de:"Anthropomorphisierung und emotionale Bindung in Mensch-KI-Beziehungen, mit Koautorin Rodica Braniște. Veröffentlicht im Journal of Engineering Science, 33(3), S. 91–106."}},
   {lane:2, a:2024.67, b:2024.74, cls:"b", lab:{en:"Internship · Orange Systems",de:"Praktikum · Orange Systems"}, side:"l", t:{en:"Intern · Orange Systems",de:"Praktikum · Orange Systems"}, w:"09/2024", d:{en:"Built a Python CV Review tool: parsing, NLP, keyword scoring.",de:"Python-Tool „CV Review“ gebaut: Parsing, NLP, Keyword-Scoring."}},
   {lane:2, at:2024.745, cls:"", t:{en:"GigaHack 2024",de:"GigaHack 2024"}, w:"27–29/09/2024", d:{en:"ML candidate ranking; built most of the Python backend.",de:"ML-Ranking von Kandidat:innen; Großteil des Python-Backends selbst gebaut."}},
   {lane:2, at:2025.70, cls:"star", lab:{en:"CyberCare",de:"CyberCare"}, side:"l", opt:true, t:{en:"GigaHack 2025 · 1st place",de:"GigaHack 2025 · 1. Platz"}, w:"12–14/09/2025", d:{en:"CyberCare, RegTech Challenge. Team lead, main developer and pitcher (100+ audience, CEO jury). 30,000 MDL.",de:"CyberCare, RegTech Challenge. Teamleitung, Hauptentwicklerin und Pitch (100+ Publikum, CEO-Jury). 30.000 MDL."}},
@@ -1599,8 +1600,8 @@ const MX = [ // e = evidenced; cat = filter group
 ];
 
 const REFS = [
-  {body:"Postică, A., &amp; Braniște, R. (2026). <i>Anthropomorphization and Emotional Attachment in Human–AI Relationships: A Cross-Sectional Quantitative Study.</i> Journal of Engineering Science.",
-   st:{en:"reviewed · revised · awaiting publication",de:"begutachtet · überarbeitet · Veröffentlichung ausstehend"}},
+  {body:"Postică, A., &amp; Braniște, R. (2026). <i>Anthropomorphization and Emotional Attachment in Human–AI Relationships: A Cross-Sectional Quantitative Study.</i> Journal of Engineering Science, <i>33</i>(3), 91–106. <a href=\"https://doi.org/10.52326/jes.utm.2026.33(3).06\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.52326/jes.utm.2026.33(3).06</a>",
+   st:{en:"published · open access",de:"veröffentlicht · Open Access"}},
   {body:"Postică, A. (2025). <i>Applications of Social Network Analysis in Data Science.</i> In: Technical-Scientific Conference of Undergraduate, Master and PhD Students, Technical University of Moldova, Chișinău, 14–16 May 2025, pp. 573–575.",
    st:{en:"conference proceedings",de:"Tagungsband"}},
   {body:"Postică, A. (2026). <i>Quantitative Analysis of Attachment and Perceived Humanity in Human–AI Relationships.</i> BSc thesis, Technical University of Moldova.",
@@ -1655,7 +1656,7 @@ const CYCLE = [
    p:{en:"Ran Pearson correlations and multiple linear regression (R² = .371) and checked multicollinearity with VIF, all in Python.",de:"Pearson-Korrelationen und multiple lineare Regression (R² = ,371) gerechnet und Multikollinearität mit VIF geprüft, alles in Python."},
    ev:["scipy","regression","VIF"]},
   {k:{en:"Write-up",de:"Publikation"}, h:{en:"Writing & dissemination",de:"Schreiben & Veröffentlichen"},
-   p:{en:"Wrote the study up as a journal article, now reviewed, revised and awaiting publication, after defending it as a BSc thesis graded 10/10. Already published a conference paper on social network analysis in 2025.",de:"Die Studie als Fachartikel ausgearbeitet, der begutachtet und überarbeitet wurde und nun auf die Veröffentlichung wartet, nachdem sie als mit 10/10 bewertete BSc-Abschlussarbeit verteidigt wurde. 2025 bereits ein Konferenzpaper zu Social Network Analysis veröffentlicht."},
+   p:{en:"Published the study as a journal article in the Journal of Engineering Science (2026), after defending it as a BSc thesis graded 10/10. Also published a conference paper on social network analysis in 2025.",de:"Die Studie als Fachartikel im Journal of Engineering Science (2026) veröffentlicht, nachdem sie als mit 10/10 bewertete BSc-Abschlussarbeit verteidigt wurde. 2025 bereits ein Konferenzpaper zu Social Network Analysis veröffentlicht."},
    ev:["10 / 10","JES","proceedings 2025"]}
 ];
 const TOWARD_CHIPS = {en:["data analyst","→ data scientist","survey & product analytics","part-time · Vienna"],de:["Data Analyst","→ Data Scientist","Umfrage- & Produktanalyse","Teilzeit · Wien"]};
@@ -1703,7 +1704,7 @@ const UI = {
   tlTitle:{en:"Trajectory · 2019 → 2028",de:"Werdegang · 2019 → 2028"},
   yearLbl:{en:"Year",de:"Jahr"},
   today:{en:"today",de:"heute"},
-  kicker:{en:"Journal article · Journal of Engineering Science · with Rodica Braniște",de:"Fachartikel · Journal of Engineering Science · mit Rodica Braniște"},
+  kicker:{en:"Published · Journal of Engineering Science 33(3), 2026 · with Rodica Braniște · <a href=\"https://doi.org/10.52326/jes.utm.2026.33(3).06\" target=\"_blank\" rel=\"noopener\">DOI</a>",de:"Veröffentlicht · Journal of Engineering Science 33(3), 2026 · mit Rodica Braniște · <a href=\"https://doi.org/10.52326/jes.utm.2026.33(3).06\" target=\"_blank\" rel=\"noopener\">DOI</a>"},
   specTitle:{en:"Spec sheet · regression",de:"Datenblatt · Regression"},
   finding:{en:"Finding",de:"Befund"},
   kf:[{en:"r = .41",de:"r = ,41"},{en:"r = .52",de:"r = ,52"},{en:"indirect",de:"indirekt"},{en:"n.s.",de:"n. s."}],
@@ -2261,7 +2262,7 @@ function renderRefs(){
   const seen = SEEN.has("pubs");
   $("#refs").innerHTML = REFS.map((r, i) => `<li class="pub card spot rv${seen ? " in" : ""}" data-g="pubs" style="--d:${i}">
     <span class="idx" aria-hidden="true">0${i + 1}</span>
-    <div><p class="cite">${r.body}</p><div class="meta"><span class="pill c${i}"><i></i>${L(r.st)}</span>${i === 0 ? `<div class="pipe4" role="img" aria-label="${attr(L(UI.pipeAria) + ": " + L(UI.stages4[2]))}">${UI.stages4.map((s, k) => `${k ? '<span class="ln"></span>' : ""}<span class="st${k <= 2 ? " on" : ""}"><i></i>${L(s)}</span>`).join("")}</div>` : ""}</div></div>
+    <div><p class="cite">${r.body}</p><div class="meta"><span class="pill c${i}"><i></i>${L(r.st)}</span>${i === 0 ? `<div class="pipe4" role="img" aria-label="${attr(L(UI.pipeAria) + ": " + L(UI.stages4[3]))}">${UI.stages4.map((s, k) => `${k ? '<span class="ln"></span>' : ""}<span class="st${k <= 3 ? " on" : ""}"><i></i>${L(s)}</span>`).join("")}</div>` : ""}</div></div>
     <button type="button" class="copy" data-i="${i}">${ICON.copy}<span>${L(UI.cite)}</span></button></li>`).join("");
   $$("#refs .copy").forEach(b => b.addEventListener("click", async () => {
     const tmp = document.createElement("div"); tmp.innerHTML = REFS[b.dataset.i].body;
